@@ -1,7 +1,7 @@
 // LUV V2Ray backend. Supplier URLs stay here and in D1; customers never receive them.
 // ============ ME PELI DEKA WITHARAK WENAS KARANNA ============
-const ADMIN_EMAIL = 'YOUR_GMAIL@gmail.com';
-const GOOGLE_CLIENT_ID = 'PASTE_CLIENT_ID.apps.googleusercontent.com';
+const ADMIN_EMAIL = 'geenathhasinidu100@gmail.com';
+const GOOGLE_CLIENT_ID = '84163872687-qsvo0kdge01km2rs2o585dcttuj66f53.apps.googleusercontent.com';
 // ============================================================
 const enc = new TextEncoder();
 const GB = 1073741824;
