@@ -1,0 +1,8 @@
+name = "luv-v2ray"
+main = "worker.js"
+compatibility_date = "2026-09-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "luv-v2ray"
+database_id = "b95471cf-382a-41ef-a86a-e145b603a41b"
